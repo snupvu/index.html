@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Góc Chia Sẻ Bóng Đá | Vũ Đức Minh Hiếu</title>
+  <title>Góc Chia Sẻ Bóng Đá</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
@@ -52,7 +52,7 @@
       text-decoration: underline;
     }
 
-    /* Thanh điều hướng kiểu Google Sites Diplomat */
+    /* Thanh điều hướng */
     .navbar {
       position: sticky;
       top: 0;
@@ -199,6 +199,18 @@
       border: 1px solid rgba(255, 255, 255, 0.22);
       border-radius: 16px;
       padding: 36px 28px;
+    }
+
+    .student-badge {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #f1fbf2;
     }
 
     .hero h1 {
@@ -418,7 +430,7 @@
       color: var(--primary-dark);
     }
 
-    /* Nhóm thu gọn giống Google Sites */
+    /* Nhóm thu gọn */
     .collapsible-group {
       margin-top: 32px;
       display: flex;
@@ -481,27 +493,13 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .license-header img {
       height: 31px;
       width: auto;
       display: block;
-    }
-
-    .license-badge-tag {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      background: var(--primary);
-      color: #ffffff;
-    }
-
-    .license-box.strict .license-badge-tag {
-      background: #e65100;
     }
 
     .license-box h3 {
@@ -537,15 +535,6 @@
       display: block;
       margin-bottom: 8px;
       background-color: #dfece1;
-    }
-
-    .article-meta {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
     }
 
     .article-body p {
@@ -686,26 +675,6 @@
       white-space: nowrap;
     }
 
-    .req-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      margin-top: 26px;
-    }
-
-    .req-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 18px;
-    }
-
-    .req-card h4 {
-      color: var(--primary-dark);
-      margin-bottom: 6px;
-      font-size: 1rem;
-    }
-
     /* Chân trang */
     footer {
       background: #1b2a1e;
@@ -732,7 +701,7 @@
 
     /* Responsive */
     @media (max-width: 860px) {
-      .grid-3, .grid-2, .req-grid {
+      .grid-3, .grid-2 {
         grid-template-columns: 1fr;
       }
 
@@ -788,6 +757,7 @@
     <section id="page-home" class="page-section active">
       <div class="hero">
         <div class="hero-box">
+          <div class="student-badge">Vũ Đức Minh Hiếu • MSV: 261052801973 • Lớp: MED1.2601528.01</div>
           <h1>ĐAM MÊ TRÒN – KẾT NỐI ĐAM MÊ</h1>
           <p>Góc nhỏ cởi mở, sáng sủa chia sẻ kiến thức tập luyện, niềm vui sân cỏ và thực hành sử dụng tài nguyên mở (OER) đúng bản quyền.</p>
           <button class="btn-primary" onclick="showPage('stories')">Khám phá câu chuyện sân cỏ →</button>
@@ -802,8 +772,7 @@
           <div class="intro-block">
             <h2 class="section-title">Chào mừng bạn đến với Góc Chia Sẻ Bóng Đá!</h2>
             <p>
-              Xin chào mọi người! Mình là <strong>Vũ Đức Minh Hiếu</strong> 
-              Với mình, bóng đá không chỉ là 90 phút kịch tính trên sân mà còn là nơi gắn kết bạn bè, rèn luyện thể lực và giải tỏa căng thẳng sau những giờ học tập.
+              Xin chào mọi người! Với những người yêu môn thể thao vua, bóng đá không chỉ là 90 phút kịch tính trên sân mà còn là nơi gắn kết bạn bè, rèn luyện thể lực và giải tỏa căng thẳng sau những giờ học tập.
               Trang web này được xây dựng hoàn toàn từ các <strong>nguồn tài nguyên mở (OER)</strong> hợp lệ nhằm lan tỏa năng lượng tích cực từ sân cỏ và tôn trọng bản quyền cộng đồng.
             </p>
           </div>
@@ -824,11 +793,11 @@
               />
               <div class="card-body">
                 <h3>Kiến thức &amp; Kỹ thuật</h3>
-                <p>Tổng hợp checklist 5 bước khởi động sân 5–7 và mẹo giữ thể lực. Nội dung gốc được chia sẻ tự do theo giấy phép <strong>CC BY 4.0</strong> (chỉ cần ghi công tác giả).</p>
+                <p>Tổng hợp checklist 5 bước khởi động sân 5–7 và mẹo giữ thể lực. Nội dung được chia sẻ mở theo giấy phép <strong>CC BY 4.0</strong>.</p>
                 <div class="card-meta">
                   Ảnh: <em>Adidas soccer ball on a grass pitch</em> – Peter Glaser (<a href="https://commons.wikimedia.org/wiki/File:Adidas_soccer_ball_on_a_grass_pitch_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC0 1.0).
                 </div>
-                <span class="card-link" onclick="showPage('knowledge')">Xem cẩm nang (CC BY 4.0) →</span>
+                <span class="card-link" onclick="showPage('knowledge')">Xem cẩm nang →</span>
               </div>
             </article>
 
@@ -842,11 +811,11 @@
               />
               <div class="card-body">
                 <h3>Câu chuyện sân cỏ</h3>
-                <p>Góc cảm nhận chân thành về những trận bóng cuối tuần và tinh thần đồng đội. Bài viết gốc chia sẻ theo giấy phép <strong>CC BY-NC-ND 4.0</strong>.</p>
+                <p>Góc cảm nhận chân thành về những trận bóng cuối tuần và tinh thần đồng đội. Bài viết được chia sẻ theo giấy phép <strong>CC BY-NC-ND 4.0</strong>.</p>
                 <div class="card-meta">
                   Ảnh: <em>Match scene of Union Niederrad</em> – Chivista (<a href="https://commons.wikimedia.org/wiki/File:Match_scene_of_Union_Niederrad.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC0 1.0).
                 </div>
-                <span class="card-link" onclick="showPage('stories')">Đọc bài chia sẻ (CC BY-NC-ND 4.0) →</span>
+                <span class="card-link" onclick="showPage('stories')">Đọc bài chia sẻ →</span>
               </div>
             </article>
 
@@ -872,7 +841,7 @@
       </div>
     </section>
 
-    <!-- ==================== TRANG 2: KIẾN THỨC & KỸ THUẬT (CC BY 4.0) ==================== -->
+    <!-- ==================== TRANG 2: KIẾN THỨC & KỸ THUẬT ==================== -->
     <section id="page-knowledge" class="page-section">
       <div class="page-header">
         <h1>CẨM NANG ĐÁ BÓNG CƠ BẢN</h1>
@@ -928,15 +897,14 @@
               <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">
                 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/CC_BY_icon.svg" alt="Biểu tượng giấy phép CC BY 4.0" />
               </a>
-              <span class="license-badge-tag">Yêu cầu 3: Chỉ yêu cầu ghi công tác giả</span>
+              <h3>GIẤY PHÉP CHIA SẺ: Creative Commons Ghi công 4.0 Quốc tế (CC BY 4.0)</h3>
             </div>
-            <h3>GIẤY PHÉP CHIA SẺ: Creative Commons Ghi công 4.0 Quốc tế (CC BY 4.0)</h3>
-            <p style="margin-top:8px;">
-              Nội dung gốc <em>"Checklist 5 bước khởi động trước khi đá bóng sân 5 – sân 7"</em> do <strong>Vũ Đức Minh Hiếu</strong>  biên soạn, được phân phối theo giấy phép <strong>CC BY 4.0</strong>.
+            <p>
+              Nội dung <em>"Checklist 5 bước khởi động trước khi đá bóng sân 5 – sân 7"</em> được phân phối theo giấy phép <strong>CC BY 4.0</strong>.
             </p>
             <ul class="license-list">
               <li><strong>Bạn được phép:</strong> Sao chép, chia sẻ lại, chỉnh sửa, thiết kế lại thành infographic hoặc sử dụng cho bất kỳ mục đích nào (kể cả mục đích thương mại).</li>
-              <li><strong>Điều kiện duy nhất:</strong> Phải ghi công tác giả (<strong>Vũ Đức Minh Hiếu</strong>), đính kèm liên kết tới trang web này và ghi chú nếu bạn có chỉnh sửa nội dung.</li>
+              <li><strong>Điều kiện duy nhất:</strong> Ghi công tác giả, đính kèm liên kết tới trang web này và ghi chú nếu có chỉnh sửa nội dung.</li>
               <li><strong>Văn bản giấy phép đầy đủ:</strong> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">https://creativecommons.org/licenses/by/4.0/</a></li>
             </ul>
           </div>
@@ -944,21 +912,17 @@
       </div>
     </section>
 
-    <!-- ==================== TRANG 3: CÂU CHUYỆN SÂN CỎ (CC BY-NC-ND 4.0) ==================== -->
+    <!-- ==================== TRANG 3: CÂU CHUYỆN SÂN CỎ ==================== -->
     <section id="page-stories" class="page-section">
       <div class="page-header">
         <h1>CÂU CHUYỆN SÂN CỎ</h1>
-        <p>Những góc nhìn và kỷ niệm cá nhân về bóng đá – Chia sẻ theo giấy phép CC BY-NC-ND 4.0</p>
+        <p>Những góc nhìn và kỷ niệm về bóng đá – Chia sẻ theo giấy phép CC BY-NC-ND 4.0</p>
       </div>
 
       <div class="section-band">
         <div class="container">
           <article class="article-wrap">
             <h2 class="section-title">Vì sao trận bóng cuối tuần luôn là liều thuốc tinh thần tuyệt nhất?</h2>
-            <div class="article-meta">
-              <span>✍️ Tác giả: <strong>Vũ Đức Minh Hiếu</strong> </span>
-              <span>🏷️ Chuyên mục: Góc chia sẻ sân cỏ</span>
-            </div>
 
             <img
               class="article-hero-img"
@@ -980,7 +944,7 @@
                 "Một cá nhân xuất sắc có thể tạo nên khoảnh khắc đẹp, nhưng chính tinh thần đồng đội và niềm vui sẻ chia mới biến mỗi trận bóng trở thành kỷ niệm khó quên."
               </div>
               <p>
-                Với mình, bóng đá đẹp nhất không chỉ nằm ở tỷ số thắng thua, mà ở cảm giác được kết nối, được động viên nhau đứng dậy sau mỗi pha ngã và giữ cho bản thân một tinh thần luôn cởi mở, tích cực. Chỉ cần một quả bóng và vài người bạn cùng đam mê, cuối tuần nào cũng trở nên thật đáng nhớ.
+                Bóng đá đẹp nhất không chỉ nằm ở tỷ số thắng thua, mà ở cảm giác được kết nối, được động viên nhau đứng dậy sau mỗi pha ngã và giữ cho bản thân một tinh thần luôn cởi mở, tích cực. Chỉ cần một quả bóng và vài người bạn cùng đam mê, cuối tuần nào cũng trở nên thật đáng nhớ.
               </p>
             </div>
 
@@ -990,14 +954,13 @@
                 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">
                   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cc_by-nc-nd_icon.svg" alt="Biểu tượng giấy phép CC BY-NC-ND 4.0" />
                 </a>
-                <span class="license-badge-tag">Yêu cầu 4: Ghi công – Phi thương mại – Không phái sinh</span>
+                <h3>GIẤY PHÉP CHIA SẺ: Creative Commons Ghi công – Phi thương mại – Không phái sinh 4.0 Quốc tế (CC BY-NC-ND 4.0)</h3>
               </div>
-              <h3>GIẤY PHÉP CHIA SẺ: Creative Commons Ghi công – Phi thương mại – Không phái sinh 4.0 Quốc tế (CC BY-NC-ND 4.0)</h3>
-              <p style="margin-top:8px;">
-                Bài viết gốc <em>"Vì sao trận bóng cuối tuần luôn là liều thuốc tinh thần tuyệt nhất?"</em> do <strong>Vũ Đức Minh Hiếu</strong>  sáng tác, được cấp phép theo <strong>CC BY-NC-ND 4.0</strong>.
+              <p>
+                Bài viết <em>"Vì sao trận bóng cuối tuần luôn là liều thuốc tinh thần tuyệt nhất?"</em> được cấp phép theo <strong>CC BY-NC-ND 4.0</strong>.
               </p>
               <ul class="license-list">
-                <li><strong>Bạn được phép:</strong> Tải về và chia sẻ lại bài viết này <strong>nguyên trạng</strong> (giữ nguyên toàn bộ câu chữ) kèm ghi công tác giả (<strong>Vũ Đức Minh Hiếu</strong>).</li>
+                <li><strong>Bạn được phép:</strong> Tải về và chia sẻ lại bài viết này <strong>nguyên trạng</strong> (giữ nguyên toàn bộ câu chữ) kèm ghi công tác giả.</li>
                 <li><strong>Bạn không được phép:</strong> Sử dụng bài viết cho mục đích thương mại (<strong>NC</strong>), hoặc cắt xén, chỉnh sửa, phối lại để phân phối các sản phẩm phái sinh (<strong>ND</strong>).</li>
                 <li><strong>Văn bản giấy phép đầy đủ:</strong> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">https://creativecommons.org/licenses/by-nc-nd/4.0/</a></li>
               </ul>
@@ -1011,7 +974,7 @@
     <section id="page-contact" class="page-section">
       <div class="page-header">
         <h1>LIÊN HỆ &amp; GIAO LƯU</h1>
-        <p>Chia sẻ câu chuyện bóng đá yêu thích hoặc gửi góp ý cho trang web của mình nhé!</p>
+        <p>Chia sẻ câu chuyện bóng đá yêu thích hoặc gửi góp ý cho trang web nhé!</p>
       </div>
 
       <div class="section-band soft">
@@ -1019,7 +982,7 @@
           <div class="form-card">
             <h2 class="section-title" style="font-size:1.35rem;">Gửi lời nhắn giao lưu sân cỏ</h2>
             <p style="color:var(--text-muted); margin-bottom:20px; font-size:0.94rem;">
-              Mình là <strong>Vũ Đức Minh Hiếu</strong> . Bạn hãy để lại đôi dòng chia sẻ ở biểu mẫu dưới đây nhé!
+              Bạn có kỷ niệm đáng nhớ nào trên sân bóng hay muốn góp ý cho trang web? Hãy để lại đôi dòng chia sẻ ở biểu mẫu dưới đây nhé!
             </p>
             <form id="contactForm" onsubmit="handleContactSubmit(event)">
               <div class="form-group">
@@ -1038,7 +1001,7 @@
               </div>
               <div class="form-group">
                 <label for="message">Lời nhắn hoặc góp ý cho trang web *</label>
-                <textarea id="message" rows="4" placeholder="Chia sẻ kỷ niệm sân cỏ hoặc góp ý giúp mình cải thiện trang web..." required></textarea>
+                <textarea id="message" rows="4" placeholder="Chia sẻ kỷ niệm sân cỏ hoặc góp ý giúp trang web tốt hơn..." required></textarea>
               </div>
               <button type="submit" class="btn-green">Gửi lời nhắn</button>
               <div id="formSuccess" class="form-success">
@@ -1049,9 +1012,9 @@
 
           <div class="guestbook-list" id="guestbookList">
             <div class="guestbook-item">
-              
+              <strong>Góc Chia Sẻ Bóng Đá</strong> <span class="pill">Lời chào</span>
               <p style="margin-top:6px; font-size:0.93rem; color:var(--text-muted);">
-                Chào mừng thầy/cô và các bạn ghé thăm trang web bài tập chuyên cần của mình. Chúc mọi người luôn có những trận bóng thật vui và an toàn!
+                Chào mừng mọi người ghé thăm Góc Chia Sẻ Bóng Đá. Chúc các bạn luôn có những trận bóng thật vui và an toàn!
               </p>
             </div>
           </div>
@@ -1062,13 +1025,13 @@
     <!-- ==================== TRANG 5: NGUỒN & BẢN QUYỀN (OER) ==================== -->
     <section id="page-credits" class="page-section">
       <div class="page-header">
-        <h1>MINH BẠCH NGUỒN MỞ &amp; BẢN QUYỀN</h1>
-        <p>Kê khai 100% tài nguyên mở đã sử dụng và chứng minh tuân thủ đúng phạm vi giấy phép Creative Commons</p>
+        <h1>NGUỒN MỞ &amp; BẢN QUYỀN</h1>
+        <p>Kê khai minh bạch toàn bộ tài nguyên mở (OER) đã sử dụng trên trang web</p>
       </div>
 
       <div class="section-band">
         <div class="container">
-          <h2 class="section-title">1. Bảng kê khai tài nguyên mở (OER) đã sử dụng</h2>
+          <h2 class="section-title">Bảng kê khai tài nguyên mở (OER) đã sử dụng</h2>
           <p style="color:var(--text-muted);">
             Tất cả hình ảnh và biểu tượng trên trang web đều được lấy trực tiếp từ kho tài nguyên mở <strong>Wikimedia Commons</strong>, có ghi rõ tên tác giả, đường dẫn gốc và sử dụng đúng phạm vi quy định của từng giấy phép.
           </p>
@@ -1161,11 +1124,6 @@
               </tbody>
             </table>
           </div>
-
-          
-              <p style="font-size:0.93rem; color:var(--text-muted);">Bài chia sẻ <em>"Vì sao trận bóng cuối tuần..."</em> tại trang <a href="javascript:void(0)" onclick="showPage('stories')"><strong>Câu chuyện sân cỏ</strong></a> được cấp phép theo <strong>CC BY-NC-ND 4.0</strong>.</p>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -1175,11 +1133,10 @@
   <footer>
     <div class="container">
       <p>
-        © 2026 <strong>Góc Chia Sẻ Bóng Đá</strong> | Bài tập chuyên cần – Sinh viên thực hiện:
-        <strong>Vũ Đức Minh Hiếu</strong> | MSV: <strong>261052801973</strong> | Lớp: <strong>MED1.2601528.01</strong>
+        © 2026 <strong>Góc Chia Sẻ Bóng Đá</strong> | <strong>Vũ Đức Minh Hiếu</strong> – MSV: <strong>261052801973</strong> – Lớp: <strong>MED1.2601528.01</strong>
       </p>
       <p class="footer-sub">
-        Toàn bộ hình ảnh sử dụng tài nguyên mở từ Wikimedia Commons. Nội dung gốc được phân phối theo nhãn giấy phép
+        Hình ảnh sử dụng tài nguyên mở từ Wikimedia Commons. Các nội dung chia sẻ áp dụng giấy phép
         <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> và
         <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a> ghi rõ dưới mỗi bài viết.
       </p>
